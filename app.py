@@ -4,7 +4,7 @@
 import streamlit as st
 import numpy as np
 import pandas as pd
-
+from PIL import Image
 st.title("Web App")
 st.write("**これがこれこそがstreamlitアプリ**")
 
@@ -22,3 +22,5 @@ data = {
 map_data = pd.DataFrame(data)
 # 地図に散布図を描く
 st.map(map_data)
+image = Image.open('ground.jpg')
+st.image(image,width=400)
